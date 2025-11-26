@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel='preconnect' href='https://fonts.googleapis.com'>
+  <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+  <link href='https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap' rel='stylesheet'>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind CDN pour les classes utilitaires -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS personnalisé -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- PostHog Analytics -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_SiOV4osTxFf6wZXztRabxiTx6GJGCXGMJPS0Cp5nyW5',{api_host:'https://us.i.posthog.com'})
+  </script>
+
+  <title>Farmer</title>
+</head>
+<body>
+  <!-- Main Container -->
+  <div class="main-container flex flex-row">
+
+    <!-- Sidebar -->
+    <aside class="sidebar flex flex-col pb-8">
+      <div class="p-6 border-b border-white/20">
+        <h1 class="text-4xl font-light">
+          Farmer
+        </h1>
+        <p class="text-sm text-secondary">V0.1.0</p>
+      </div>
+
+      <!-- Hotkey Info -->
+      <div class="border-b border-white/20 py-6 px-4">
+          <div class="text-base font-medium mb-2">Raccourci clavier</div>
+          <div class="space-y-1.5 text-sm font-light text-secondary">
+            <div class="flex items-center justify-between">
+              <span>Suivant</span>
+              <div class="code-tag-blue">
+                  <div
+                    class="pointer-events-none absolute inset-0
+                          bg-[image:repeating-linear-gradient(135deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_1px,_transparent_6px)]
+                          [--pattern-fg:rgba(0,188,255,0.2)]
+                          "
+                  ></div>
+                <code id="hotkeyNext">  
+                  - 
+                </code>
+                
+              </div>
+            </div>
+              <div class="flex items-center justify-between">
+              <span>Précédent</span>
+              <div class="code-tag-blue" >
+                  <div
+                    class="pointer-events-none absolute inset-0
+                          bg-[image:repeating-linear-gradient(135deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_1px,_transparent_6px)]
+                          [--pattern-fg:rgba(0,188,255,0.2)]
+                          "
+                  ></div>
+              <code id="hotkeyPrev">
+                -
+              </code>
+              </div>
+            </div>
+          </div>
+          <button id="btnDefineHotkey" class="btn-secondary w-full mt-3 text-sm font-light text-white">
+            <span>Modifier</span>
+          </button>
+        
+      </div>
+
+      <!-- Mouse Buttons -->
+      <div class="border-b border-white/20 py-6 px-4">
+          <div class="text-base font-medium mb-2">Raccourcis souris</div>
+          <div class="space-y-1.5 text-sm font-light text-secondary">
+              <div class="flex items-center justify-between">
+
+              <span>Suivant</span>
+              <div class="code-tag-pink" >
+                  <div
+                    class="pointer-events-none absolute inset-0
+                          bg-[image:repeating-linear-gradient(135deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_1px,_transparent_6px)]
+                          [--pattern-fg:rgba(252,100,182,0.2)]
+                          "
+                  ></div>
+                <code id="mouseNext">
+                  -
+                </code>
+              </div>
+            </div>
+              <div class="flex items-center justify-between">
+              <span>Précédent</span>
+              <div class="code-tag-pink" >
+                  <div
+                    class="pointer-events-none absolute inset-0
+                          bg-[image:repeating-linear-gradient(135deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_1px,_transparent_6px)]
+                          [--pattern-fg:rgba(252,100,182,0.2)]
+                          "
+                  ></div>
+              <code id="mousePrev">
+                -
+              </code>
+              </div>
+            </div>
+          <button id="btnDefineMouseShortcuts" class="btn-secondary w-full mt-3 text-sm font-light text-white">
+            <span>Modifier</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Configurations -->
+       <div class="py-4 px-4 flex-1">
+        <div class="flex gap-8 items-center" >
+            <div class="text-sm font-semibold w-full">Configuration</div>
+            <button id="btnSaveCfg" class="btn-icon">
+              <i data-lucide="plus" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+        <div class="space-y-1.5 py-4" id="configList">
+            <!-- Les configs seront insérées ici -->
+        
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- Decorative Margin Left -->
+    <div class="decorative-margin border-r border-l border-white/20 ">
+
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex flex-col flex-1">
+      <!-- Header -->
+      <header class="border-gray-800 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-4">
+          <h2 class="text-lg font-semibold text-white">Fenêtres</h2>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button id="btnRefresh" class="btn btn-secondary">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+            <span>Rafraîchir la liste</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Windows Grid -->
+      <div class="overflow-y-auto" id="mainContent">
+        <!-- Empty state (sera remplacé par les cards) -->
+        <div class="empty-state" id="emptyState">
+          <div class="mb-4 text-gray-600">
+            <i data-lucide="gamepad-2" class="w-16 h-16"></i>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-400 mb-2">Aucune fenêtre détectée</h3>
+          <p class="text-gray-500 mb-6">Clique sur "Rafraîchir" pour détecter les fenêtres</p>
+          <button class="btn btn-secondary " onclick="document.getElementById('btnRefresh').click()">
+            <i data-lucide="scan" class="w-4 h-4"></i>
+            <span>Scanner maintenant</span>
+          </button>
+        </div>
+
+        <!-- Windows list (sera rempli dynamiquement) -->
+        <div id="windowsGrid" style="display: none;">
+          <!-- Les cards de fenêtres seront insérées ici -->
+        </div>
+      </div>
+    </main>
+
+    <!-- Decorative Margin Right -->
+    <div class="decorative-margin footer-bg border-l border-white/20">
+    </div>
+
+  </div>
+
+  <!-- Footer Bar -->
+  <footer class="footer-bar flex justify-center w-full border-t border-white/20 ">
+      <div class="px-6 py-3 flex items-center justify-between text-xs relative z-50">
+        <!-- Links -->
+          <div class="flex flex-row items-center gap-3 text-xs  gap-8">
+            <a href="https://farmer-dofus.vercel.app/"
+              class="footer-link"
+              title="Site officiel">
+              Site officiel
+            </a>
+            <span>·</span>
+            <a href="https://airtable.com/appfFqCYGSrnHTIt1/pag4pwFrSWGpYnQBA/form"
+              class="footer-link"
+              title="Signaler un bug">
+              Signaler un bug
+            </a>
+            <span>·</span>
+            <a href="https://airtable.com/appfFqCYGSrnHTIt1/pagS5tuwmhkQQD52g/form"
+              class="footer-link"
+              title="Envoyer un feedback">
+              Feedback
+            </a>
+            <span>·</span>
+            <a href="https://buymeacoffee.com/baptistemorillon"
+              class="footer-link"
+              title="Soutenir le projet">
+              Soutenir le projet
+            </a>
+        </div>
+  </footer>
+
+  <!-- Toast container -->
+  <div id="toastContainer"></div>
+
+  <!-- Modal Overlay -->
+  <div id="modalOverlay" class="modal-overlay" style="display: none;">
+    <!-- Hotkey Modal -->
+    <div id="hotkeyModal" class="modal" style="display: none;">
+      <div class="modal-header">
+        <h3 class="modal-title flex items-center gap-2">
+          <i data-lucide="keyboard" class="w-5 h-5"></i>
+          Définir le raccourci clavier
+        </h3>
+      </div>
+      <div class="modal-body">
+        <p class="text-gray-400 text-sm mb-4">Appuie sur la combinaison de touches (Ctrl/Alt/Shift/Win + Touche)</p>
+        <div class="hotkey-display">
+          <div id="hotkeyDisplay" class="text-2xl font-bold text-blue-400">
+            En attente...
+          </div>
+        </div>
+        <p class="text-xs text-gray-500 mt-4">Appuie sur Échap pour annuler</p>
+      </div>
+    </div>
+
+    <!-- Config Name Modal -->
+    <div id="configModal" class="modal" style="display: none;">
+      <div class="modal-header">
+        <h3 class="modal-title flex items-center gap-2">
+          <i data-lucide="save" class="w-5 h-5"></i>
+          Sauvegarder la configuration
+        </h3>
+      </div>
+      <div class="modal-body">
+        <label class="text-sm text-gray-400 mb-2 block">Nom de la configuration</label>
+        <input
+          type="text"
+          id="configNameInput"
+          class="modal-input"
+          placeholder="Ex: PvM Farm, Kolizeum..."
+          maxlength="50"
+        />
+      </div>
+      <div class="modal-footer">
+        <button id="configModalCancel" class="btn btn-ghost">Annuler</button>
+        <button id="configModalSave" class="btn btn-secondary">Sauvegarder</button>
+      </div>
+    </div>
+
+    <!-- Mouse Button Modal -->
+    <div id="mouseModal" class="modal" style="display: none; max-width: 600px;">
+      <div class="modal-header">
+        <h3 class="modal-title flex items-center gap-2">
+          <i data-lucide="mouse" class="w-5 h-5"></i>
+          Modifier les raccourcis souris
+        </h3>
+      </div>
+      <div class="modal-body">
+        <p class="text-gray-400 text-sm mb-4">Clique sur chaque section pour définir le raccourci souris (X1 ou X2)</p>
+
+        <div class="flex gap-4 mb-4">
+          <!-- Section Suivant -->
+          <div id="mouseNextSection" class="flex-1 border-2 border-pink-500/30 rounded-lg p-6 cursor-pointer hover:border-pink-500/60 transition-all duration-200 bg-gray-900/50">
+            <div class="text-center">
+              <div class="text-sm text-gray-400 mb-2">Suivant</div>
+              <div id="mouseNextDisplay" class="text-lg font-semibold text-pink-400 min-h-[32px] flex items-center justify-center">
+                -
+              </div>
+              <div id="mouseNextStatus" class="text-xs text-gray-500 mt-2">
+                Cliquer pour setup
+              </div>
+            </div>
+          </div>
+
+          <!-- Section Précédent -->
+          <div id="mousePrevSection" class="flex-1 border-2 border-pink-500/30 rounded-lg p-6 cursor-pointer hover:border-pink-500/60 transition-all duration-200 bg-gray-900/50">
+            <div class="text-center">
+              <div class="text-sm text-gray-400 mb-2">Précédent</div>
+              <div id="mousePrevDisplay" class="text-lg font-semibold text-pink-400 min-h-[32px] flex items-center justify-center">
+                -
+              </div>
+              <div id="mousePrevStatus" class="text-xs text-gray-500 mt-2">
+                Cliquer pour setup
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-xs text-gray-500 text-center">Clic droit pour effacer un raccourci</p>
+      </div>
+      <div class="modal-footer">
+        <button id="mouseModalCancel" class="btn btn-ghost">Annuler</button>
+        <button id="mouseModalSave" class="btn btn-secondary">Sauvegarder</button>
+      </div>
+    </div>
+
+
+  <!-- SortableJS for drag & drop -->
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.2/Sortable.min.js"></script>
+
+  <script src="./app.js"></script>
+
+  <!-- Lucide Icons Initialization -->
+  <script>
+    // Initialise les icônes Lucide après le chargement du DOM
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>

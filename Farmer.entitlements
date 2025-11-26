@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Disable sandbox - app needs full system access to control windows -->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+
+	<!--
+		SECURITY: get-task-allow disabled for production
+		This prevents debuggers from attaching to the app, improving security.
+
+		For development/debugging: set to <true/> temporarily
+		WARNING: Never ship to production with get-task-allow enabled!
+	-->
+	<key>com.apple.security.get-task-allow</key>
+	<false/>
+
+	<!-- File access for user-selected files only -->
+	<key>com.apple.security.files.user-selected.read-only</key>
+	<true/>
+</dict>
+</plist>

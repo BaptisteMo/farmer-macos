@@ -1,0 +1,519 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		34D2E8492E9FA80A006A57C6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 34D2E8482E9FA80A006A57C6 /* Assets.xcassets */; };
+		34FF128D2EB3A4C5004DA01D /* MouseBindingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12812EB3A4C5004DA01D /* MouseBindingManager.swift */; };
+		34FF128E2EB3A4C5004DA01D /* AppEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12842EB3A4C5004DA01D /* AppEntry.swift */; };
+		34FF128F2EB3A4C5004DA01D /* WebViewBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF127E2EB3A4C5004DA01D /* WebViewBridge.swift */; };
+		34FF12902EB3A4C5004DA01D /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12802EB3A4C5004DA01D /* HotKeyManager.swift */; };
+		34FF12912EB3A4C5004DA01D /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12822EB3A4C5004DA01D /* Settings.swift */; };
+		34FF12922EB3A4C5004DA01D /* AppCycler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12872EB3A4C5004DA01D /* AppCycler.swift */; };
+		34FF12932EB3A4C5004DA01D /* WebContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF128A2EB3A4C5004DA01D /* WebContentView.swift */; };
+		3AED478B6BFA45D2B01C9EEB /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7983577FFCB4D7083827EBA /* SplashScreenView.swift */; };
+		34FF12942EB3A4C5004DA01D /* WindowConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12852EB3A4C5004DA01D /* WindowConfig.swift */; };
+		34FF12952EB3A4C5004DA01D /* WindowScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12882EB3A4C5004DA01D /* WindowScanner.swift */; };
+		34FF129D2EB3A530004DA01D /* app.js in Resources */ = {isa = PBXBuildFile; fileRef = 34FF129A2EB3A530004DA01D /* app.js */; };
+		34FF129E2EB3A530004DA01D /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 34FF129B2EB3A530004DA01D /* index.html */; };
+		
+		34FF12A29D1B9925CDFD415C /* FarmerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12A1754A1F5C8D88449C /* FarmerApp.swift */; };
+		35DD69521EBA58DD4D23A1A8 /* style.css in Resources */ = {isa = PBXBuildFile; fileRef = 35CC0C1E11556D504DC9A23D /* style.css */; };
+		29842BBA987E473AB9D09178 /* icon_big.png in Resources */ = {isa = PBXBuildFile; fileRef = 27EBEE561C504BACB62C5C0D /* icon_big.png */; };
+		34FF12A2909DC3A71C2646E1 /* FarmerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FF12A19028352086334B0E /* FarmerApp.swift */; };
+		56F078F9FA38407AAB3E4A2B /* SplashContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0F68AD211D4C03A64ABB58 /* SplashContainerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		347653A12E9E755900CA353D /* Farmer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Farmer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		34D2E8472E9FA6FC006A57C6 /* Dofus Switcher-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Dofus Switcher-Bridging-Header.h"; sourceTree = "<group>"; };
+		34D2E8482E9FA80A006A57C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		34FF127E2EB3A4C5004DA01D /* WebViewBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewBridge.swift; sourceTree = "<group>"; };
+		34FF12802EB3A4C5004DA01D /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		34FF12812EB3A4C5004DA01D /* MouseBindingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseBindingManager.swift; sourceTree = "<group>"; };
+		34FF12822EB3A4C5004DA01D /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		34FF12842EB3A4C5004DA01D /* AppEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEntry.swift; sourceTree = "<group>"; };
+		34FF12852EB3A4C5004DA01D /* WindowConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowConfig.swift; sourceTree = "<group>"; };
+		34FF12872EB3A4C5004DA01D /* AppCycler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCycler.swift; sourceTree = "<group>"; };
+		34FF12882EB3A4C5004DA01D /* WindowScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowScanner.swift; sourceTree = "<group>"; };
+		34FF128A2EB3A4C5004DA01D /* WebContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebContentView.swift; sourceTree = "<group>"; };
+		B7983577FFCB4D7083827EBA /* SplashScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreenView.swift; sourceTree = "<group>"; };
+		34FF129A2EB3A530004DA01D /* app.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = app.js; sourceTree = "<group>"; };
+		34FF129B2EB3A530004DA01D /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		34FF129F2EB3A581004DA01D /* Dofus-Switcher-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Dofus-Switcher-Info.plist"; sourceTree = "<group>"; };
+		34FF12A1754A1F5C8D88449C /* FarmerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmerApp.swift; sourceTree = "<group>"; };
+		35CC0C1E11556D504DC9A23D /* style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = style.css; path = ui/style.css; sourceTree = "<group>"; };
+		27EBEE561C504BACB62C5C0D /* icon_big.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_big.png; sourceTree = "<group>"; };
+		FDADAAAADFC9A4ABCAFA261E8 /* Farmer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Farmer.entitlements; sourceTree = "<group>"; };
+		34FF12A19028352086334B0E /* FarmerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmerApp.swift; sourceTree = "<group>"; };
+		5F0F68AD211D4C03A64ABB58 /* SplashContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashContainerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3476539E2E9E755900CA353D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		347653982E9E755900CA353D = {
+			isa = PBXGroup;
+			children = (
+				34FF129F2EB3A581004DA01D /* Dofus-Switcher-Info.plist */,
+				FDADAAAADFC9A4ABCAFA261E8 /* Farmer.entitlements */,
+				347653A22E9E755900CA353D /* Products */,
+				34D2E8472E9FA6FC006A57C6 /* Dofus Switcher-Bridging-Header.h */,
+				34FF12A19028352086334B0E /* FarmerApp.swift */,
+				34FF12A1754A1F5C8D88449C /* FarmerApp.swift */,
+				34D2E8482E9FA80A006A57C6 /* Assets.xcassets */,
+				34FF128C2EB3A4C5004DA01D /* Backend */,
+				34FF129C2EB3A530004DA01D /* ui */
+			);
+			sourceTree = "<group>";
+		};
+		347653A22E9E755900CA353D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				347653A12E9E755900CA353D /* Farmer.app */
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		34FF127F2EB3A4C5004DA01D /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				34FF127E2EB3A4C5004DA01D /* WebViewBridge.swift */
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+		34FF12832EB3A4C5004DA01D /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				34FF12802EB3A4C5004DA01D /* HotKeyManager.swift */,
+				34FF12812EB3A4C5004DA01D /* MouseBindingManager.swift */,
+				34FF12822EB3A4C5004DA01D /* Settings.swift */
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		34FF12862EB3A4C5004DA01D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				34FF12842EB3A4C5004DA01D /* AppEntry.swift */,
+				34FF12852EB3A4C5004DA01D /* WindowConfig.swift */
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		34FF12892EB3A4C5004DA01D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				34FF12872EB3A4C5004DA01D /* AppCycler.swift */,
+				34FF12882EB3A4C5004DA01D /* WindowScanner.swift */
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		34FF128B2EB3A4C5004DA01D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				34FF128A2EB3A4C5004DA01D /* WebContentView.swift */,
+				B7983577FFCB4D7083827EBA /* SplashScreenView.swift */,
+				5F0F68AD211D4C03A64ABB58 /* SplashContainerView.swift */
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		34FF128C2EB3A4C5004DA01D /* Backend */ = {
+			isa = PBXGroup;
+			children = (
+				34FF127F2EB3A4C5004DA01D /* Bridge */,
+				34FF12832EB3A4C5004DA01D /* Managers */,
+				34FF12862EB3A4C5004DA01D /* Models */,
+				34FF12892EB3A4C5004DA01D /* Services */,
+				34FF128B2EB3A4C5004DA01D /* Views */
+			);
+			path = Backend;
+			sourceTree = "<group>";
+		};
+		34FF129C2EB3A530004DA01D /* ui */ = {
+			isa = PBXGroup;
+			children = (
+				34FF129A2EB3A530004DA01D /* app.js */,
+				34FF129B2EB3A530004DA01D /* index.html */,
+				27EBEE561C504BACB62C5C0D /* icon_big.png */
+			);
+			path = ui;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		347653A02E9E755900CA353D /* Farmer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 347653AC2E9E755B00CA353D /* Build configuration list for PBXNativeTarget "Farmer" */;
+			buildPhases = (
+				3476539D2E9E755900CA353D /* Sources */,
+				3476539E2E9E755900CA353D /* Frameworks */,
+				3476539F2E9E755900CA353D /* Resources */
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Farmer;
+			packageProductDependencies = (
+			);
+			productName = "Dofus Switcher";
+			productReference = 347653A12E9E755900CA353D /* Farmer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		347653992E9E755900CA353D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					347653A02E9E755900CA353D = {
+						CreatedOnToolsVersion = 26.0.1;
+						LastSwiftMigration = 2600;
+					};
+				};
+			};
+			buildConfigurationList = 3476539C2E9E755900CA353D /* Build configuration list for PBXProject "Farmer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base
+			);
+			mainGroup = 347653982E9E755900CA353D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 347653A22E9E755900CA353D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				347653A02E9E755900CA353D /* Farmer */
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3476539F2E9E755900CA353D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34D2E8492E9FA80A006A57C6 /* Assets.xcassets in Resources */,
+				34FF129D2EB3A530004DA01D /* app.js in Resources */,
+				34FF129E2EB3A530004DA01D /* index.html in Resources */,
+				35DD69521EBA58DD4D23A1A8 /* style.css in Resources */,
+				29842BBA987E473AB9D09178 /* icon_big.png in Resources */,			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3476539D2E9E755900CA353D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56F078F9FA38407AAB3E4A2B /* SplashContainerView.swift in Sources */,
+				34FF12A29D1B9925CDFD415C /* FarmerApp.swift in Sources */,
+				34FF128D2EB3A4C5004DA01D /* MouseBindingManager.swift in Sources */,
+				34FF128E2EB3A4C5004DA01D /* AppEntry.swift in Sources */,
+				34FF128F2EB3A4C5004DA01D /* WebViewBridge.swift in Sources */,
+				34FF12902EB3A4C5004DA01D /* HotKeyManager.swift in Sources */,
+				34FF12912EB3A4C5004DA01D /* Settings.swift in Sources */,
+				34FF12922EB3A4C5004DA01D /* AppCycler.swift in Sources */,
+				34FF12932EB3A4C5004DA01D /* WebContentView.swift in Sources */,
+				3AED478B6BFA45D2B01C9EEB /* SplashScreenView.swift in Sources */,
+				34FF12942EB3A4C5004DA01D /* WindowConfig.swift in Sources */,
+				34FF12952EB3A4C5004DA01D /* WindowScanner.swift in Sources */
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		347653AA2E9E755B00CA353D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9T4XDWR7WS;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				EXCLUDED_ARCHS = "";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)"
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = "xrsimulator xros watchsimulator watchos macosx iphonesimulator iphoneos driverkit appletvsimulator appletvos";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		347653AB2E9E755B00CA353D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9T4XDWR7WS;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				EXCLUDED_ARCHS = "";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = "xrsimulator xros watchsimulator watchos macosx iphonesimulator iphoneos driverkit appletvsimulator appletvos";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		347653AD2E9E755B00CA353D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Farmer.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9T4XDWR7WS;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Dofus-Switcher-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_LSUIElement = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				LSMinimumSystemVersion = 13.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Dofus-Switcher";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xrsimulator xros watchsimulator watchos macosx iphonesimulator iphoneos driverkit appletvsimulator appletvos";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Dofus Switcher-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		347653AE2E9E755B00CA353D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALLOW_TARGET_PLATFORM_SPECIALIZATION = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Farmer.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9T4XDWR7WS;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Dofus-Switcher-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_LSUIElement = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				LSMinimumSystemVersion = 13.2;
+				MACOSX_DEPLOYMENT_TARGET = 13.5;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "Test.Dofus-Switcher";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xrsimulator xros watchsimulator watchos macosx iphonesimulator iphoneos driverkit appletvsimulator appletvos";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Dofus Switcher-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3476539C2E9E755900CA353D /* Build configuration list for PBXProject "Farmer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				347653AA2E9E755B00CA353D /* Debug */,
+				347653AB2E9E755B00CA353D /* Release */
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		347653AC2E9E755B00CA353D /* Build configuration list for PBXNativeTarget "Farmer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				347653AD2E9E755B00CA353D /* Debug */,
+				347653AE2E9E755B00CA353D /* Release */
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 347653992E9E755900CA353D /* Project object */;
+}

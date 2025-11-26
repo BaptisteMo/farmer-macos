@@ -1,0 +1,693 @@
+/* ============================================
+   Farmer - Styles CSS
+   ============================================ */
+
+/* === CSS Variables === */
+:root {
+  /* Colors */
+  --bg-primary: #030712;
+  --bg-secondary: #030712;
+  --text-primary: #ffffff;
+  --text-secondary: #9AA1AF;
+  --accent-blue: #00BCFF;
+  --accent-pink: #FC64B6;
+  --footer-stripe:#353941; /* couleur des hachures  */
+
+
+  /* Borders */
+  --border-light: rgba(255, 255, 255, 0.2);
+  --border-accent-light: rgba(0, 188, 255, 0.3);
+  --border-medium: rgba(255, 255, 255, 0.3);
+  --border-strong: rgba(255, 255, 255, 0.4);
+}
+
+/* === Base Styles === */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+/* === Custom Scrollbar === */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-medium);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+.text-secondary{
+  color: var(--text-secondary);
+}
+
+text-list{
+    color: var(--text-secondary);
+    font-size: 18px;
+}
+
+/* === Animations === */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes logoFadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splashFadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+/* === Splash Screen === */
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.splash-screen.fade-out {
+  animation: splashFadeOut 0.5s ease-out forwards;
+}
+
+.splash-logo {
+  width: 128px;
+  height: 128px;
+  animation: logoFadeIn 0.6s ease-out 0.2s backwards;
+  filter: drop-shadow(0 0 30px rgba(0, 188, 255, 0.3));
+}
+
+/* === Window Card === */
+.window-card {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  padding :1rem;
+  user-select: none; /* Prevent text selection during drag */
+  -webkit-user-select: none; /* Safari */
+}
+
+.window-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-top-color: rgba(0, 188, 255, 0.2);
+  border-bottom-color: rgba(0, 188, 255, 0.2);
+}
+
+.window-card:active {
+  background: rgba(255, 255, 255, 0.01);
+}
+
+.window-card.inactive {
+  color: var(--text-secondary);
+  width : 100%;
+}
+
+.window-card.inactive:hover {
+  color: var(--text-primary);
+}
+
+/* === App Icon === */
+.app-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.app-icon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.code-tag-blue{
+  position: relative;
+  color: var(--accent-blue);
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 188, 255, 0.40);
+}
+
+.code-tag-pink{
+  position: relative;
+  color: var(--accent-pink);
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(252, 100, 182, 0.40);
+}
+/* === Button Styles === */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-pink) 100%);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 4px 12px rgba(0, 188, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  text-align: left;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+  border-color: var(--border-medium);
+}
+
+/* === Badge Styles === */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+}
+
+.badge-info {
+  background: rgba(0, 188, 255, 0.1);
+  color: var(--accent-blue);
+  border: 1px solid var(--border-light);
+}
+
+.badge-success {
+  background: rgba(252, 100, 182, 0.1);
+  color: var(--accent-pink);
+  border: 1px solid var(--border-light);
+}
+
+/* === Toast Notifications === */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  min-width: 300px;
+  max-width: 500px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-medium);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+.toast.success {
+  border-left: 4px solid var(--accent-pink);
+}
+
+.toast.error {
+  border-left: 4px solid #ef4444;
+}
+
+.toast.info {
+  border-left: 4px solid var(--accent-blue);
+}
+
+/* === Empty State === */
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* === Toggle Switch === */
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 26px;
+  background: rgba(255, 255, 255, 0.1);
+  border:1px solid rgba(255, 255, 255, 0.40);
+  border-radius: 13px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.toggle.active {
+  background: rgba(255, 255, 255, 0.3);
+  border:1px solid rgba(255, 255, 255, 0.70);
+}
+
+.toggle::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background-color: rgba(255, 255, 255, 0.60);
+  border-radius: 50%;
+  transition: transform 0.15s ease;
+}
+
+.toggle.active::after {
+  transform: translateX(19px);
+  background-color: white;
+}
+
+.toggle:hover {
+  opacity: 0.9;
+}
+
+/* === Cycle Order Badge === */
+.cycle-badge {
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: 28px;
+  height: 28px;
+  background: var(--accent-blue);
+  border: 2px solid var(--bg-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: white;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 188, 255, 0.4);
+}
+
+/* === Layout === */
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main-container {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: var(--bg-primary);
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.decorative-margin {
+  width: 40px;
+  flex-shrink: 0;
+  border : 1 px solid rgba(255, 255, 255, 0.2);
+
+    background-image: repeating-linear-gradient(
+    135deg,                /* ou 315deg si tu préfères */
+    var(  --footer-stripe) 0,
+    var(  --footer-stripe) 1px, /* ligne très fine */
+    transparent 1px,
+    transparent 12px
+  );
+  background-size: 17px 17px; /* à ajuster : 10, 12, 16… */
+}
+
+main {
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex: 1;
+}
+
+.header-gradient {
+  background: linear-gradient(135deg, rgba(0, 188, 255, 0.05) 0%, rgba(252, 100, 182, 0.05) 100%);
+  border-bottom: 1px solid var(--border-light);
+}
+
+
+/* === Modal Styles === */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-medium);
+  border-radius: 1rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+  width: 90%;
+  max-width: 500px;
+  animation: slideIn 0.3s ease-out;
+}
+
+.modal-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.modal-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-medium);
+  border-radius: 0.5rem;
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.modal-input:focus {
+  outline: none;
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(0, 188, 255, 0.1);
+}
+
+.modal-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.hotkey-display {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(16, 185, 129, 0.1) 100%);
+  border: 2px dashed #3b82f6;
+  border-radius: 0.75rem;
+  padding: 2rem;
+  text-align: center;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* === Footer Links === */
+.footer-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  border-radius: 0.25rem;
+}
+
+.footer-link:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+.footer-link:active {
+  color: #60a5fa;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #9ca3af;
+  padding: 0.5rem;
+}
+
+.btn-ghost:hover {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.btn-icon {
+  border-radius: 4px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.1s ease, border-color 0.1s ease, color 0.1s ease;
+  border: 1px solid;
+  color: var(--text-secondary);
+  border-color: rgba(0, 0, 0, 0);
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+}
+.btn-icon:hover{
+  background-color: rgba(255, 255, 255, 0.08);
+  border:1px solid;
+  color: var(--text-primary);
+  border-color: var(--border-medium);
+}
+
+.btn-icon:active {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.btn-icon-compact {
+  border-radius: 6px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.1s ease, border-color 0.1s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.03);
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.btn-icon-compact:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: var(--text-primary);
+}
+
+.btn-icon-compact:active {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* === Configuration Items === */
+.config-item-active {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: var(--text-primary);
+}
+
+.config-item-inactive {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-secondary);
+}
+
+.config-item-inactive:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.config-item-name {
+  padding: 4px;
+  border-radius: 4px;
+  text-align: left;
+  font-size: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 100%;
+}
+
+
+.config-item-active .btn-icon-delete {
+  opacity: 1;
+}
+
+/* ============================================
+   DRAG & DROP STYLES
+   ============================================ */
+
+/* Make only the drag handle grabbable */
+.drag-handle {
+  cursor: grab;
+  transition: transform 0.2s ease, color 0.2s ease;
+  padding: 0.25rem;
+  margin: -0.25rem; /* Expand clickable area */
+  user-select: none; /* Prevent text selection */
+  -webkit-user-select: none; /* Safari */
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+/* State when item is being chosen/selected */
+.sortable-chosen {
+  cursor: grab !important;
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 188, 255, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+/* State during drag */
+.sortable-drag {
+  cursor: grabbing !important;
+  opacity: 0.5 !important;
+  background: rgba(0, 188, 255, 0.1) !important;
+  border-top: 2px dashed rgba(0, 188, 255, 0.5) !important;
+  transform: rotate(2deg);
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+/* Placeholder/ghost where the item will be dropped */
+.sortable-ghost {
+  opacity: 0.3 !important;
+  background: rgba(0, 188, 255, 0.05) !important;
+  border: 2px dashed rgba(0, 188, 255, 0.4) !important;
+  border-radius: 8px;
+}
+
+/* Prevent text selection during drag */
+.sortable-fallback {
+  opacity: 0 !important;
+}
